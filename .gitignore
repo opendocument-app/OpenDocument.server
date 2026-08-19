@@ -1,1 +1,5 @@
-node_modules
+node_modules/
+
+# Never again: a service account key lived here and was public for four years.
+service-account.json
+*.json.key
